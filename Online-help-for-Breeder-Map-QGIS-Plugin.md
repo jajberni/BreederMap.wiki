@@ -63,6 +63,9 @@ to generate the temporary layers with the polygons and gap points.
 
 The individual plots and points can be edited in QGIS as usual.
 
+![image](https://user-images.githubusercontent.com/1574585/162413701-b58cc0a1-5709-4d7c-bd60-e72ab65e8fad.png)
+
+
 Please, remember to make the layers permanent otherwise, they will be
 lost when closing QGIS.
 
